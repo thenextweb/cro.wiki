@@ -9,4 +9,5 @@ This will provide you with a walkthrough to see
 6. Copy paste the example testing code found in this repository. Prepend the code with: `<script>` and append: `</script>`.
 7. Don't forget to change the variables and create variants in the code.
 8. Choose the right trigger and save the tag.
-9. Don't forget to publish the container.
+9. Make sure the test works perfectly by previewing the container.
+10. Don't forget to publish the container.
